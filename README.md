@@ -141,15 +141,16 @@ The model generates a training loss curve showing how the prediction error decre
 
 ### Home Page
 
-![Home](screenshots/home.png)
+<img width="2940" height="1768" alt="image" src="https://github.com/user-attachments/assets/4ea67c6e-ff6f-4b9a-b61a-0afbdca3b30e" />
+
 
 ### Prediction Result
 
-![Prediction](screenshots/prediction.png)
+<img width="1470" height="884" alt="Image" src="https://github.com/user-attachments/assets/3ceaaf1d-2974-499b-9571-bc202406ee79" />
 
 ### Training Loss Curve
 
-![Graph](screenshots/graph.png)
+<img width="647" height="548" alt="Image" src="https://github.com/user-attachments/assets/bb6836da-12d5-433f-a23c-6ec4e32653f6" />
 
 ---
 
@@ -158,7 +159,7 @@ The model generates a training loss curve showing how the prediction error decre
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/neural-student-predictor.git
+git clone https://github.com/athiraarun06/neural-student-predictor.git
 ```
 
 ### Navigate to Project Directory
@@ -261,7 +262,5 @@ Software.
 
 Athira Arun
 
-B.Tech Computer Science Engineering  
-Karunya Institute of Technology and Sciences
 
 ---
